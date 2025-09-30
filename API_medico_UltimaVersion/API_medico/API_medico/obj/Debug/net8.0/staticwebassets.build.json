@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "AZ18goQ5ZL9VR/zf9KHE4rWlJo99u5ETwIKKqRAuI+U=",
+  "Source": "API_medico",
+  "BasePath": "_content/API_medico",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

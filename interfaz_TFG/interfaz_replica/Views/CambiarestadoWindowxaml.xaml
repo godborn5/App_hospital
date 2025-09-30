@@ -1,0 +1,24 @@
+﻿<Window x:Class="interfaz_replica.Views.CambiarestadoWindowxaml"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Cambiar Estado" Height="200" Width="300" WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <ComboBox x:Name="EstadoComboBox" Margin="0 0 0 10">
+            <ComboBoxItem Content="Programada"/>
+            <ComboBoxItem Content="Realizada"/>
+            <ComboBoxItem Content="Cancelada"/>
+            <ComboBoxItem Content="No Asistió"/>
+        </ComboBox>
+
+        <Button Content="Guardar"
+                Grid.Row="1"
+                Click="Guardar_Click"
+                Width="100"
+                HorizontalAlignment="Right"/>
+    </Grid>
+</Window>

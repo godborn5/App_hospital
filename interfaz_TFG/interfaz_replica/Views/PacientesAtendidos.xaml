@@ -1,0 +1,51 @@
+﻿<UserControl x:Class="interfaz_replica.Views.PacientesAtendidos"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    
+    
+    <UserControl.Resources>
+        <Style TargetType="CalendarDayButton">
+            <Setter Property="ToolTip" Value="{x:Null}" />
+            <Setter Property="Background" Value="Transparent" />
+
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="LightBlue" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </UserControl.Resources>
+
+
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Calendar x:Name="CalendarControl"
+                  SelectedDatesChanged="CalendarControl_SelectedDatesChanged"
+                  Loaded="CalendarControl_Loaded"
+                  Margin="0,0,0,10"/>
+
+        <DataGrid x:Name="CitasDataGrid"
+                  Grid.Row="1"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  Margin="0,10,0,0">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="CIPA" Binding="{Binding CIPAPaciente}" Width="*" />
+                <DataGridTextColumn Header="Fecha y Hora" Binding="{Binding FechaHora}" Width="*" />
+                <DataGridTextColumn Header="Motivo" Binding="{Binding Motivo}" Width="*" />
+                <DataGridTextColumn Header="Observaciones" Binding="{Binding Observaciones}" Width="*" />
+                <DataGridTextColumn Header="Estado" Binding="{Binding Estado}" Width="*" />
+                <DataGridTextColumn Header="Duración (min)" Binding="{Binding DuracionEstimadaMin}" Width="*" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>

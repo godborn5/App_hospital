@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\controllers\\medicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\controllers\\medicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\modelsterminologia\\terminologiacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\modelsterminologia\\terminologiacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\modelsterminologia\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\modelsterminologia\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\controllers\\terminologiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\controllers\\terminologiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\models\\clinicacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\models\\clinicacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\models\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\models\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\models\\estadocitadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\models\\estadocitadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\api_medico.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\api_medico.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\models\\prescripcion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\models\\prescripcion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|e:\\tfg\\api_medico_ultimaversion\\api_medico\\api_medico\\models\\citamedica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986AA14A-EEE6-4DA1-B5C2-9E4E12AFC747}|API_medico\\API_medico.csproj|solutionrelative:api_medico\\models\\citamedica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 15,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CitaMedica.cs",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Models\\CitaMedica.cs",
+              "RelativeDocumentMoniker": "API_medico\\Models\\CitaMedica.cs",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Models\\CitaMedica.cs",
+              "RelativeToolTip": "API_medico\\Models\\CitaMedica.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T17:30:46.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClinicaContext.cs",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Models\\ClinicaContext.cs",
+              "RelativeDocumentMoniker": "API_medico\\Models\\ClinicaContext.cs",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Models\\ClinicaContext.cs",
+              "RelativeToolTip": "API_medico\\Models\\ClinicaContext.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAABsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T17:23:41.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TerminologiaController.cs",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Controllers\\TerminologiaController.cs",
+              "RelativeDocumentMoniker": "API_medico\\Controllers\\TerminologiaController.cs",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Controllers\\TerminologiaController.cs",
+              "RelativeToolTip": "API_medico\\Controllers\\TerminologiaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T20:30:19.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Medicamento.cs",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\ModelsTerminologia\\Medicamento.cs",
+              "RelativeDocumentMoniker": "API_medico\\ModelsTerminologia\\Medicamento.cs",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\ModelsTerminologia\\Medicamento.cs",
+              "RelativeToolTip": "API_medico\\ModelsTerminologia\\Medicamento.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T20:28:01.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TerminologiaContext.cs",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\ModelsTerminologia\\TerminologiaContext.cs",
+              "RelativeDocumentMoniker": "API_medico\\ModelsTerminologia\\TerminologiaContext.cs",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\ModelsTerminologia\\TerminologiaContext.cs",
+              "RelativeToolTip": "API_medico\\ModelsTerminologia\\TerminologiaContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T20:27:19.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MedicoController.cs",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Controllers\\MedicoController.cs",
+              "RelativeDocumentMoniker": "API_medico\\Controllers\\MedicoController.cs",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Controllers\\MedicoController.cs",
+              "RelativeToolTip": "API_medico\\Controllers\\MedicoController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T15:48:26.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\appsettings.json",
+              "RelativeDocumentMoniker": "API_medico\\appsettings.json",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\appsettings.json",
+              "RelativeToolTip": "API_medico\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-25T15:44:43.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Program.cs",
+              "RelativeDocumentMoniker": "API_medico\\Program.cs",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Program.cs",
+              "RelativeToolTip": "API_medico\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T15:46:05.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EstadoCitaDto.cs",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Models\\EstadoCitaDto.cs",
+              "RelativeDocumentMoniker": "API_medico\\Models\\EstadoCitaDto.cs",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Models\\EstadoCitaDto.cs",
+              "RelativeToolTip": "API_medico\\Models\\EstadoCitaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T16:05:30.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Prescripcion.cs",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Models\\Prescripcion.cs",
+              "RelativeDocumentMoniker": "API_medico\\Models\\Prescripcion.cs",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Models\\Prescripcion.cs",
+              "RelativeToolTip": "API_medico\\Models\\Prescripcion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T08:39:33.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Medico.cs",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Models\\Medico.cs",
+              "RelativeDocumentMoniker": "API_medico\\Models\\Medico.cs",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\Models\\Medico.cs",
+              "RelativeToolTip": "API_medico\\Models\\Medico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T19:50:52.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "API_medico.http",
+              "DocumentMoniker": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\API_medico.http",
+              "RelativeDocumentMoniker": "API_medico\\API_medico.http",
+              "ToolTip": "E:\\TFG\\API_medico_UltimaVersion\\API_medico\\API_medico\\API_medico.http",
+              "RelativeToolTip": "API_medico\\API_medico.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-06-05T13:50:00.888Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+﻿<UserControl x:Class="interfaz_replica.Views.RecetaView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="650" d:DesignWidth="530">
+    <Grid Background="White" Margin="20">
+        <Border BorderBrush="Gray" BorderThickness="2" Padding="20" CornerRadius="10">
+            <StackPanel>
+
+                <!-- Encabezado -->
+                <TextBlock Text="🏥 Hospital Central MEDILINK360" FontSize="24" FontWeight="Bold" Margin="0,0,0,10"/>
+                <TextBlock Text="Receta Médica Electrónica" FontSize="18" FontStyle="Italic" Margin="0,0,0,20"/>
+
+                <!-- Información del paciente -->
+                <TextBlock Text="👤 Paciente:" FontWeight="Bold"/>
+                <TextBlock x:Name="CipaText" Margin="0,0,0,10"/>
+                <TextBlock Text="📛 Nombre del paciente:" FontWeight="Bold"/>
+                <TextBlock x:Name="NombrePacienteText" Margin="0,0,0,10"/>
+
+                <!-- Médico -->
+                <TextBlock Text="👨‍⚕️ Nombre del médico:" FontWeight="Bold"/>
+                <TextBlock x:Name="MedicoText" Margin="0,0,0,10"/>
+
+                <!-- Medicamento -->
+                <TextBlock Text="💊 Medicamento:" FontWeight="Bold"/>
+                <TextBlock x:Name="MedicamentoText" Margin="0,0,0,5"/>
+                <TextBlock Text="🧪 Dosis:" FontWeight="Bold"/>
+                <TextBlock x:Name="DosisText" Margin="0,0,0,5"/>
+                <TextBlock Text="⏰ Frecuencia:" FontWeight="Bold"/>
+                <TextBlock x:Name="FrecuenciaText" Margin="0,0,0,10"/>
+
+                <!-- Fechas -->
+                <TextBlock Text="📅 Periodo de tratamiento:" FontWeight="Bold"/>
+                <TextBlock x:Name="FechaInicioText"/>
+                <TextBlock x:Name="FechaFinText" Margin="0,0,0,10"/>
+
+                <!-- Observaciones -->
+                <TextBlock Text="📌 Indicaciones adicionales:" FontWeight="Bold"/>
+                <TextBlock x:Name="ObservacionesText" TextWrapping="Wrap" Margin="0,0,0,10"/>
+
+                
+                
+                
+
+                <!-- Firma -->
+                <TextBlock Text="______________________________" Margin="0,10,0,5"/>
+                <TextBlock Text="Firma electrónica del médico" HorizontalAlignment="Center"/>
+                <!-- Botón de exportar -->
+                <Button Content="📄 Exportar como PDF"
+        Margin="0,20,0,0"
+        Width="200"
+        HorizontalAlignment="Center"
+        Click="ExportarPdf_Click"/>
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

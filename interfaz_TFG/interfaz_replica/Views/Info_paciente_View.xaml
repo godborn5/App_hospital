@@ -1,0 +1,73 @@
+﻿<UserControl x:Class="interfaz_replica.Views.Info_paciente_View"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Información del paciente -->
+        <StackPanel Grid.Column="0" Margin="10">
+            <TextBlock Text="Información del Paciente" FontSize="20" FontWeight="Bold" Margin="0,0,0,20" Foreground="Black"/>
+
+            <TextBlock Text="CIPA:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding Paciente.Cipa}" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Nombre:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding Paciente.Nombre}" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Apellidos:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding Paciente.Apellidos}" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Dirección:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding Paciente.Direccion}" TextWrapping="Wrap" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Edad:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding Paciente.Edad}" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Teléfono:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding Paciente.Telefono}" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Email:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding Paciente.Email}" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Sexo:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding Paciente.Sexo}" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Fecha de Nacimiento:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding Paciente.FechaNacimiento}" Margin="0,0,0,10"/>
+        </StackPanel>
+
+        <!-- Historial médico -->
+        <StackPanel Grid.Column="1" Margin="10">
+            <TextBlock Text="Historial Médico" FontSize="20" FontWeight="Bold" Margin="0,0,0,20" Foreground="DarkRed"/>
+
+            <TextBlock Text="Enfermedades Crónicas:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding HistorialMedico.EnfermedadesCronicas}" TextWrapping="Wrap" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Alergias:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding HistorialMedico.Alergias}" TextWrapping="Wrap" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Cirugías Previas:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding HistorialMedico.CirugiasPrevias}" TextWrapping="Wrap" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Grupo Sanguíneo:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding HistorialMedico.GrupoSanguineo}" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Medicamentos Actuales:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding HistorialMedico.MedicamentosActuales}" TextWrapping="Wrap" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Vacunación Actualizada:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding HistorialMedico.VacunacionActualizada}" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Fecha Última Vacuna:" FontWeight="SemiBold"/>
+            <TextBlock Text="{Binding HistorialMedico.FechaUltimaVacuna}" Margin="0,0,0,10"/>
+        </StackPanel>
+    </Grid>
+</UserControl>
